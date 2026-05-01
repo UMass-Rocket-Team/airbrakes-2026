@@ -1,0 +1,6 @@
+.pio/
+.vscode/
+logs/
+*.log
+*.csv
+.DS_Store
